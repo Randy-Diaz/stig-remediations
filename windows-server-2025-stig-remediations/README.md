@@ -22,7 +22,6 @@ Before is from a Tenable STIG scan. After is from the script's own check. A resc
 Take a snapshot, then run PowerShell as Administrator.
 
 ```powershell
-.\Invoke-FeaturedFixes.ps1                     # apply all 10
 .\scripts\WN25-CC-000430.ps1                   # apply one
 .\scripts\WN25-CC-000430.ps1 -Check            # check only
 .\scripts\WN25-CC-000430.ps1 -Rollback         # undo
